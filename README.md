@@ -212,6 +212,6 @@ I take on custom software projects: SaaS platforms, e-commerce systems, internal
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
 
-<sub>Proudly created with <a href="https://gprm.itsvg.in">GPRM</a></sub>
+
 
 </div>
